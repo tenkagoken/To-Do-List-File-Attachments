@@ -17,4 +17,3 @@ Attachments are saved under `App_Data/attachments`, outside `wwwroot`. The app a
 - Show the uploaded file name on the list and download it from a link.
 - Edit a task and optionally replace the file.
 - Delete the stored file when deleting its task, following the file-cleanup point the instructor made while discussing brand logos.
-

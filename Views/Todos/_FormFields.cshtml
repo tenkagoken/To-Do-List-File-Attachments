@@ -1,0 +1,6 @@
+@model TodoAttachmentTask.Models.TodoForm
+<div class="field"><label asp-for="Name">Task name <span>*</span></label><input asp-for="Name" placeholder="e.g. Finish project proposal" autocomplete="off" /><span asp-validation-for="Name" class="error"></span></div>
+<div class="field"><label asp-for="Description">Description <span>*</span></label><textarea asp-for="Description" rows="5" placeholder="What needs to get done?"></textarea><span asp-validation-for="Description" class="error"></span></div>
+<div class="field"><label asp-for="Deadline">Deadline <span>*</span></label><input asp-for="Deadline" type="datetime-local" asp-format="{0:yyyy-MM-ddTHH:mm}" /><span asp-validation-for="Deadline" class="error"></span></div>
+<div class="field"><label asp-for="Attachment">Attachment <span class="optional">optional</span></label><input asp-for="Attachment" type="file" accept=".pdf,.txt,.png,.jpg,.jpeg,.docx,.xlsx" /><small>PDF, TXT, PNG, JPG, DOCX or XLSX · up to 10 MB</small><span asp-validation-for="Attachment" class="error"></span></div>
+@if (Model.ExistingFileName is not null) { <div class="current-file">Current file: <strong>@Model.ExistingFileName</strong><br /><small>Choose a new file only if you want to replace it.</small></div> }

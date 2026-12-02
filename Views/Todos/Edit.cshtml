@@ -1,0 +1,3 @@
+@model TodoAttachmentTask.Models.TodoForm
+@{ ViewData["Title"] = "Edit task"; }
+<div class="breadcrumb"><a asp-action="Index">All tasks</a><span>/</span> Edit task</div><div class="form-layout"><div class="form-copy"><p class="eyebrow">EDIT TASK</p><h1>Keep the details<br /><em>up to date.</em></h1><p>Change the task information or choose a new attachment to replace the current file.</p></div><form method="post" enctype="multipart/form-data" class="form-card">@Html.AntiForgeryToken()<h2>Task details</h2><p>Required fields are marked with *.</p><partial name="_FormFields" model="Model" /><div class="form-actions"><button class="button button-primary" type="submit">Save changes ↗</button><a class="button button-plain" asp-action="Index">Cancel</a></div></form></div>

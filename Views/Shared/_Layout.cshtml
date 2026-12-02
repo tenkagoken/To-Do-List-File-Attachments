@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>@ViewData["Title"] · Taskflow</title><link rel="stylesheet" href="~/css/site.css" asp-append-version="true" /></head>
+<body><header class="topbar"><div class="wrap topbar-inner"><a class="brand" asp-controller="Todos" asp-action="Index"><span class="brand-icon">✓</span> taskflow<span class="brand-dot">.</span></a><nav aria-label="Main navigation"><a asp-controller="Todos" asp-action="Index">All tasks</a><a asp-controller="Todos" asp-action="Create">New task</a></nav><span class="course-label">ASP.NET CORE MVC · FILE UPLOAD EXERCISE</span></div></header>
+<main class="wrap">@if (TempData["Message"] is string message) { <div class="toast" role="status">✓ @message</div> }@RenderBody()</main>
+<footer class="footer"><div class="wrap"><span>Taskflow · To-do attachments exercise</span><span>Built with ASP.NET Core MVC and SQL Server</span></div></footer>@await RenderSectionAsync("Scripts", required: false)</body></html>
